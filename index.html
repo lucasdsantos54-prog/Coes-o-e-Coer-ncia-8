@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coesão e Coerência</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Coesão e Coerência: Conceitos Essenciais da Linguagem</h1>
+        <p>Navegue pelas abas abaixo para explorar o assunto de forma interativa e detalhada!</p>
+    </header>
+
+    <div class="container">
+        <!-- Abas de navegação -->
+        <div class="tabs">
+            <button class="tab-btn active" onclick="openTab('introducao')">Introdução</button>
+            <button class="tab-btn" onclick="openTab('coesao')">Coesão</button>
+            <button class="tab-btn" onclick="openTab('coerencia')">Coerência</button>
+            <button class="tab-btn" onclick="openTab('diferencas')">Diferenças</button>
+            <button class="tab-btn" onclick="openTab('exemplos')">Exemplos Práticos</button>
+            <button class="tab-btn" onclick="openTab('dicas')">Dicas e Aplicações</button>
+        </div>
+
+        <!-- Conteúdo das abas -->
+        <div id="introducao" class="tab-content active">
+            <h2>O que é um Texto e Por Que Coesão e Coerência Importam?</h2>
+            <p>Um texto é qualquer sequência de palavras organizadas para transmitir ideias, informações ou emoções. Para que um texto seja eficaz, ele precisa ser <strong>coeso</strong> (ligado internamente) e <strong>coerente</strong> (lógico e compreensível). Esses conceitos são fundamentais na produção textual, ajudando a evitar confusões e tornar a comunicação clara.</p>
+            <p><strong>Importância:</strong> Em redações, artigos ou conversas, textos sem coesão ou coerência podem parecer fragmentados ou sem sentido, dificultando a compreensão do leitor.</p>
+            <img src="https://via.placeholder.com/600x300?text=Import%C3%A2ncia+do+Texto" alt="Importância do Texto">
+            <p><strong>Exemplo simples:</strong> "Eu gosto de ler. Livros são legais." (Coeso e coerente, pois as ideias se conectam.)</p>
+            <button class="interactive-btn" onclick="highlightExample('introducao')">Destacar Exemplo</button>
+        </div>
+
+        <div id="coesao" class="tab-content">
+            <h2>O que é Coesão?</h2>
+            <p>A coesão é a "cola" que une as partes do texto, garantindo fluidez. Ela ocorre no nível superficial das palavras e frases, usando mecanismos linguísticos para conectar ideias.</p>
+            <h3>Tipos de Coesão:</h3>
+            <ul>
+                <li><strong>Referencial:</strong> Usa pronomes ou palavras que se referem a algo anterior (ex.: "João foi ao mercado. Ele comprou frutas." – "Ele" refere-se a João).</li>
+                <li><strong>Lexical:</strong> Repete palavras ou usa sinônimos (ex.: "O sol brilha. A luz solar aquece a Terra.").</li>
+                <li><strong>Conjuncional:</strong> Usa conectivos como "e", "mas", "porque" (ex.: "Estudei muito, porque quero passar na prova.").</li>
+            </ul>
+            <img src="https://via.placeholder.com/600x300?text=Tipos+de+Coes%C3%A3o" alt="Tipos de Coesão">
+            <p><strong>Exemplo detalhado:</strong></p>
+            <div class="example">
+                Texto coeso: "Maria acordou cedo. Ela tomou café. Depois, foi trabalhar."
+                <br> Sem coesão: "Maria acordou cedo. Tomou café. Foi trabalhar." (Falta ligação explícita, tornando o texto abrupto.)
+            </div>
+            <button class="interactive-btn" onclick="highlightExample('coesao')">Destacar Exemplo</button>
+            <button class="interactive-btn" onclick="animateSection('coesao')">Animar Seção</button>
+        </div>
+
+        <div id="coerencia" class="tab-content">
+            <h2>O que é Coerência?</h2>
+            <p>A coerência vai além das ligações superficiais: ela garante que o texto faça sentido lógico e global. É como um quebra-cabeça onde todas as peças se encaixam para formar uma imagem completa.</p>
+            <h3>Tipos de Coerência:</h3>
+            <ul>
+                <li><strong>Local:</strong> Ideias dentro de um parágrafo fazem sentido juntas (ex.: frases sobre um mesmo tema).</li>
+                <li><strong>Global:</strong> O texto inteiro responde a uma pergunta central ou desenvolve um argumento (ex.: um ensaio sobre meio ambiente).</li>
+            </ul>
+            <img src="https://via.placeholder.com/600x300?text=Tipos+de+Coer%C3%AAncia" alt="Tipos de Coerência">
+            <p><strong>Exemplo detalhado:</strong></p>
+            <div class="example">
+                Texto coerente: "O aquecimento global é um problema. Ele causa derretimento de geleiras. Isso eleva o nível do mar."
+                <br> Incoerente: "O aquecimento global é um problema. Eu gosto de pizza. O céu é azul." (Ideias desconexas.)
+            </div>
+            <button class="interactive-btn" onclick="highlightExample('coerencia')">Destacar Exemplo</button>
+            <button class="interactive-btn" onclick="animateSection('coerencia')">Animar Seção</button>
+        </div>
+
+        <div id="diferencas" class="tab-content">
+            <h2>Diferenças entre Coesão e Coerência</h2>
+            <p>Embora complementares, eles são distintos:</p>
+            <table>
+                <tr><th>Aspecto</th><th>Coesão</th><th>Coerência</th></tr>
+                <tr><td>Nível</td><td>Superficial (palavras/frases)</td><td>Profundo (sentido/lógica)</td></tr>
+                <tr><td>Exemplo</td><td>Ligações com pronomes</td><td>Ideias relacionadas ao tema</td></tr>
+                <tr><td>Possível erro</td><td>Texto ligado, mas sem sentido</td><td>Texto com sentido, mas fragmentado</td></tr>
+            </table>
+            <img src="https://via.placeholder.com/600x300?text=Diferen%C3%A7as+Coes%C3%A3o+x+Coer%C3%AAncia" alt="Diferenças entre Coesão e Coerência">
+            <p><strong>Dica:</strong> Um texto perfeito combina ambos. Teste lendo em voz alta: soa fluido e lógico?</p>
+            <button class="interactive-btn" onclick="toggleVisibility('diferencas')">Ocultar/Mostrar Tabela</button>
+        </div>
+
+        <div id="exemplos" class="tab-content">
+            <h2>Exemplos Práticos</h2>
+            <p>Vamos analisar textos reais e corrigidos.</p>
+            <h3>Exemplo 1: Texto Original (Incoeso e Incoerente)</h3>
+            <div class="example">
+                "João gosta de futebol. Choveu ontem. Ele comprou um carro."
+            </div>
+            <h3>Correção (Coeso e Coerente)</h3>
+            <div class="example">
+                "João gosta de futebol. Ontem, apesar da chuva, ele foi ao estádio. Depois, decidiu comprar um carro novo para ir aos jogos."
+            </div>
+            <h3>Exemplo 2: Em uma Redação</h3>
+            <div class="example">
+                Coeso: "A poluição afeta o meio ambiente. Ela prejudica a saúde humana."
+                <br> Coerente: Liga ao tema "impactos ambientais".
+            </div>
+            <img src="https://via.placeholder.com/600x300?text=Exemplos+Pr%C3%A1ticos" alt="Exemplos Práticos">
+            <button class="interactive-btn" onclick="highlightExample('exemplos')">Destacar Exemplos</button>
+        </div>
+
+        <div id="dicas" class="tab-content">
+            <h2>Dicas e Aplicações</h2>
+            <p><strong>Como Melhorar:</strong></p>
+            <ul>
+                <li>Use conectivos (ex.: "portanto", "além disso").</li>
+                <li>Revise o texto: cada frase contribui para o todo?</li>
+                <li>Pratique: Escreva parágrafos e peça feedback.</li>
+            </ul>
+            <p><strong>Aplicações:</strong> Essencial em redações escolares, e-mails profissionais e até em discursos.</p>
+            <img src="https://via.placeholder.com/600x300?text=Dicas+e+Aplica%C3%A7%C3%B5es" alt="Dicas e Aplicações">
+            <p><strong>Exercício Mental:</strong> Pense em um texto incoerente e reescreva-o. (Sem quiz, apenas reflexão!)</p>
+            <button class="interactive-btn" onclick="animateSection('dicas')">Animar Dicas</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Site Educativo sobre Coesão e Coerência. Navegue pelas abas para aprender mais!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
